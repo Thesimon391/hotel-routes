@@ -1,0 +1,11 @@
+.banner-page{
+ width: 100%;
+ height: 250px;
+ background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/e5/25/0e/grand-bella-hotel.jpg?w=900&h=500&s=1);
+ background-position: center;
+ background-size: cover;
+}
+.banner-page h1{
+ color: white;
+ font-weight: bold;
+}
